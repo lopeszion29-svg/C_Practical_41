@@ -1,0 +1,17 @@
+1.Start
+2.Declare an integer array bookIDs[20].
+3.Declare variables searchID, i, and found.
+4.Initialize found = 0.
+5.Read the Book IDs of 20 books and store them in the array.
+6.Read the Book ID that needs to be searched and store it in searchID.
+7.Set i = 0.
+8.Compare bookIDs[i] with searchID.
+9.If they are equal:
+10.Set found = 1.
+11.Display "Book Found".
+12.Display the position of the book.
+13.Stop searching.
+14.If they are not equal, increment i by 1.
+15.Repeat steps 8–10 until all 20 elements have been checked.
+16.If found == 0, display "Book Not Found".
+Stop.
